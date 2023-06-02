@@ -11,7 +11,7 @@
   - https://github.com/orgs/arayabrain/projects/14/views/3
   - 主に管理ユーザー用
 - Board View
-  - https://github.com/orgs/arayabrain/projects/14/views/3
+  - https://github.com/orgs/arayabrain/projects/14/views/1
   - 開発メンバー用
 
 #### WBS Viewについて
